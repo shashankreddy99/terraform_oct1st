@@ -1,0 +1,8 @@
+vpc_cidr = "10.1.0.0/16"
+environment = "dev"
+region = "us-east-1"
+subnet1_cidr = "10.1.1.0/24"
+az1 = "us-east-1a"
+vpc_name = "sampleproj_vpc"
+ami_id =   "ami-09c813fb71547fc4f"
+instance_type = "t3.micro"
